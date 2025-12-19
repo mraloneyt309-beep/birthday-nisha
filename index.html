@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Nisha</title>
+  <style>
+    body {
+      margin: 0;
+      background: black;
+      color: #00ff00;
+      font-family: monospace;
+      overflow: hidden;
+    }
+    #text {
+      position: absolute;
+      top: 40%;
+      width: 100%;
+      text-align: center;
+      font-size: 26px;
+      animation: blink 1s infinite;
+    }
+    @keyframes blink {
+      0% {opacity: 1;}
+      50% {opacity: 0;}
+      100% {opacity: 1;}
+    }
+    video {
+      display: none;
+      width: 100%;
+      height: 100vh;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+
+<div id="text">
+  Accessing system...<br>
+  Happy Birthday Dear Nisha 💚
+</div>
+
+<video id="video" controls>
+  <source src="birthday.mp4" type="video/mp4">
+</video>
+
+<script>
+  setTimeout(() => {
+    document.getElementById("text").style.display = "none";
+    let v = document.getElementById("video");
+    v.style.display = "block";
+    v.play();
+  }, 4000);
+</script>
+
+</body>
+</html>
